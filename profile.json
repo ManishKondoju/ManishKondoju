@@ -1,0 +1,54 @@
+{
+  "username": "manishkondoju",
+  "name": "Manish Kumar Kondoju",
+  "bio": ["Jupyter Notebook developer. Working on CrimeInvestigationGraph", "right now."],
+  "followers": 0,
+  "repositories": 18,
+  "stars": 0,
+  "stats": { "commits": 102, "pull_reqs": 1, "stars": 0, "best_streak_days": 5 },
+  "activity": { "current_streak": 1, "best_streak": 5, "this_year": 108 },
+  "languages": [
+    { "name": "Jupyter Notebook", "color": "#DA5B0B" },
+    { "name": "Python", "color": "#3572A5" },
+    { "name": "HTML", "color": "#E34C26" },
+    { "name": "TypeScript", "color": "#3178C6" },
+    { "name": "JavaScript", "color": "#F1E05A" }
+  ],
+  "commits": [
+    "CrimeInvestiga: Add an incremental ingest step",
+    "CrimeInvestiga: Pair vehicle make with model",
+    "CrimeInvestiga: Point Render at main branch",
+    "CrimeInvestiga: Reconnect to Neo4j on timeout",
+    "manish-kondoju: Put the waving figure up top",
+    "manish-kondoju: Swap the hero background",
+    "manish-kondoju: Hero figure follows cursor",
+    "manish-kondoju: Add the character sprite"
+  ],
+  "projects": [
+    {
+      "name": "AgenticSystem",
+      "description": "Six coordinated agents taking a raw dataset through profiling, table QA, anomaly detection and reporting.",
+      "language": "Python", "stars": 0
+    },
+    {
+      "name": "disease-outbreak-detector",
+      "description": "A project in progress.",
+      "language": "Python", "stars": 0
+    },
+    {
+      "name": "er-wait-time-predictor",
+      "description": "A project in progress.",
+      "language": "Python", "stars": 0
+    },
+    {
+      "name": "Prompt2Track",
+      "description": "One text prompt becomes a finished track — lyrics, album art, and music. Three generative models working together.",
+      "language": "JavaScript", "stars": 0
+    }
+  ],
+  "contributions": {
+    "weeks": 26,
+    "cells": [[14, 0, 2], [15, 0, 2], [17, 0, 2], [14, 1, 4], [14, 3, 2], [14, 4, 2],
+              [12, 5, 1], [12, 6, 4], [13, 6, 1], [25, 6, 2]]
+  }
+}
